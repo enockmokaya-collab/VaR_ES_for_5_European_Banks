@@ -10,4 +10,4 @@ in contrast to the constant ratio $\nu/(\nu-1)$ of power-law tails. We prove tha
 
 For estimation, we give a complete proof of the asymptotic normality of the empirical quantile, an exact distribution-free confidence interval for VaR, an original convexity-based proof of the asymptotic normality of the empirical ES requiring no density assumption, the joint limit of the Gaussian plug-in estimators under arbitrary distributions with finite fourth moment, and a proof that the Gaussian plug-in is inconsistent for the true quantile under misspecification.
 
-Finally, we apply the results to an equally weighted portfolio of five euro-denominated bank equities (BNP Paribas, Deutsche Bank, Santander, ING, UniCredit) using $1\,269$ daily returns from January 2021 to December 2025 obtained from Yahoo Finance.
+Finally, we apply the results to an equally weighted portfolio of five euro-denominated bank equities using $1\,269$ daily returns from January 2021 to December 2025 obtained from Yahoo Finance.
