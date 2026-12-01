@@ -5,7 +5,7 @@ We develop, within a single self-contained framework, the three mathematical pil
 For coherence, we prove the correspondence between coherent risk measures and acceptance cones, the comonotonic additivity of VaR and ES, the failure of subadditivity of VaR and the coherence of ES through a self-contained proof of its dual representation. We then derive the Euler allocation principle and show that coherence forces every Euler contribution to be bounded by stand-alone risk.
 
 For Gaussian portfolios, we derive VaR and ES in closed form and prove Mills-ratio bounds showing that
-$$\ES_\alpha-\VaR_\alpha \to 0 \quad \text{as } \alpha \to 1,$$
+$$ES_\alpha-VaR_\alpha \to 0 \quad \text{as } \alpha \to 1,$$
 in contrast to the constant ratio $\nu/(\nu-1)$ of power-law tails. We prove that on a Gaussian space every law-invariant, translation-equivariant and positively homogeneous risk measure is of mean--standard-deviation form, and deduce that VaR is coherent there for $\alpha\ge\tfrac12$.
 
 For estimation, we give a complete proof of the asymptotic normality of the empirical quantile, an exact distribution-free confidence interval for VaR, an original convexity-based proof of the asymptotic normality of the empirical ES requiring no density assumption, the joint limit of the Gaussian plug-in estimators under arbitrary distributions with finite fourth moment, and a proof that the Gaussian plug-in is inconsistent for the true quantile under misspecification.
